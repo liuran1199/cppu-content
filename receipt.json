@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "publisher": "cppu",
+  "channel": "development",
+  "revision": 2,
+  "requires": {
+    "minClient": "0.1.0-dev.20261216.1",
+    "capabilities": []
+  },
+  "components": {
+    "configuration": 2
+  },
+  "bundle": {
+    "url": "https://raw.githubusercontent.com/liuran1199/cppu-content/main/bundles/content-2-c2e23abea29ac5204784141e5db278326de7f72e7845ecb75ba974f57669b6d8.json",
+    "bytes": 1075,
+    "sha256": "c2e23abea29ac5204784141e5db278326de7f72e7845ecb75ba974f57669b6d8"
+  }
+}
